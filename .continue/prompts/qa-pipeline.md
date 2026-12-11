@@ -14,7 +14,7 @@ invokable: true
 3. Если приложение ещё не запущено локально, проверь доступность и при необходимости подскажи/запусти dev-сервер или Docker Compose.
 
 ### Этап 2. Тест-дизайн и запись в Google Sheets
-1. Спроектируй тест-кейсы (Positive, Negative, BVA, Edge Cases, Domain Invariants).
+1. Спроектируй тест-кейсы (Positive, Negative, Boundary Value Analysis, Equivalence Partitioning, Decision Table Testing, State Transition Testing, Pairwise Testing, Cause-Effect Graphing, Error Guessing, Edge Cases, Domain Invariants).
 2. Через MCP `google-sheets` прочитай текущий лист `TestCases` (чтобы определить следующий свободный `TC_ID`, например `TC-045`) и запиши новые кейсы в таблицу `Slot Project - Test Management` (лист `TestCases`).
 3. Выстави `Automation_Status = In Progress`.
 
